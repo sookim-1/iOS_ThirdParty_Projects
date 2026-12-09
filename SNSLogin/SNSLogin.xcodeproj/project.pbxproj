@@ -3,184 +3,253 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		7625920E2B2701BD007579EA /* SuccessViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7625920D2B2701BD007579EA /* SuccessViewController.swift */; };
-		762592112B270500007579EA /* KakaoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 762592102B270500007579EA /* KakaoSDK */; };
-		762592132B270500007579EA /* KakaoSDKAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 762592122B270500007579EA /* KakaoSDKAuth */; };
-		762592152B270500007579EA /* KakaoSDKCert in Frameworks */ = {isa = PBXBuildFile; productRef = 762592142B270500007579EA /* KakaoSDKCert */; };
-		762592172B270500007579EA /* KakaoSDKCertCore in Frameworks */ = {isa = PBXBuildFile; productRef = 762592162B270500007579EA /* KakaoSDKCertCore */; };
-		762592192B270500007579EA /* KakaoSDKCommon in Frameworks */ = {isa = PBXBuildFile; productRef = 762592182B270500007579EA /* KakaoSDKCommon */; };
-		7625921D2B27F8D7007579EA /* SNSConfigurations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7625921C2B27F8D7007579EA /* SNSConfigurations.swift */; };
-		762592602B283EAB007579EA /* Pods_SNSLogin.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7326332366CF23B932D7AB4 /* Pods_SNSLogin.framework */; };
-		76C64F2D2B26EFA6000E0108 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C64F2C2B26EFA6000E0108 /* AppDelegate.swift */; };
-		76C64F2F2B26EFA6000E0108 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C64F2E2B26EFA6000E0108 /* SceneDelegate.swift */; };
-		76C64F312B26EFA6000E0108 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C64F302B26EFA6000E0108 /* ViewController.swift */; };
-		76C64F362B26EFA8000E0108 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 76C64F352B26EFA8000E0108 /* Assets.xcassets */; };
-		76C64F392B26EFA8000E0108 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 76C64F372B26EFA8000E0108 /* LaunchScreen.storyboard */; };
-		76C64F422B26EFBD000E0108 /* Then in Frameworks */ = {isa = PBXBuildFile; productRef = 76C64F412B26EFBD000E0108 /* Then */; };
-		76C64F452B26EFC8000E0108 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 76C64F442B26EFC8000E0108 /* SnapKit */; };
-		76C64F482B26EFFE000E0108 /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = 76C64F472B26EFFE000E0108 /* RxCocoa */; };
-		76C64F4A2B26EFFE000E0108 /* RxRelay in Frameworks */ = {isa = PBXBuildFile; productRef = 76C64F492B26EFFE000E0108 /* RxRelay */; };
-		76C64F4C2B26EFFE000E0108 /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 76C64F4B2B26EFFE000E0108 /* RxSwift */; };
-		76C64F4E2B26F0C7000E0108 /* SNSLoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C64F4D2B26F0C7000E0108 /* SNSLoginViewController.swift */; };
-		76C64F502B26F0D1000E0108 /* SNSSignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C64F4F2B26F0D1000E0108 /* SNSSignUpViewController.swift */; };
-		76C64F532B26F10B000E0108 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C64F522B26F10B000E0108 /* PrimaryButton.swift */; };
-		76C64F562B26F2D8000E0108 /* UIView+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C64F552B26F2D8000E0108 /* UIView+Extension.swift */; };
+		10EE3CCA67CC0A456EB57291 /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = 114203B2629C8DCC8813AB7C /* RxCocoa */; };
+		20533B89CC51095C912DAE9A /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53EFDB525BEDE8ABEA4C6771 /* AppConfiguration.swift */; };
+		360D40F4247A8934DDAB2B85 /* AuthenticationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F5A095B0977C93A5DE583B /* AuthenticationModels.swift */; };
+		38F8A1196C15177BDBF8897A /* SwiftUILoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4DC54CDC2064C5563C02E31 /* SwiftUILoginView.swift */; };
+		3D5FAD88333167E128CAABD0 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3081C281811CF4CF61DB422E /* SceneDelegate.swift */; };
+		54BEA78AAEE043217EB8FA34 /* AppConfigurationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A280104274BED2AD5FCA954E /* AppConfigurationTests.swift */; };
+		574819A985502B0B1E4D4A3C /* MockAuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15F9E8055F2BEF6FB2BEA489 /* MockAuthenticationService.swift */; };
+		5D65784647398EA090C1F8EA /* RxLoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D42B8D371E5D2190AA417C51 /* RxLoginViewController.swift */; };
+		5E1BC4F7361C90B7E2CF945C /* KakaoSDKCommon in Frameworks */ = {isa = PBXBuildFile; productRef = C0EC8E7C8F1AC04CDA48134C /* KakaoSDKCommon */; };
+		682D92CE1C391D2EA878333D /* AuthenticationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C14AD7EB4ABDCFE72364C4AC /* AuthenticationCoordinator.swift */; };
+		6946479892C11C73033E2233 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 768CAAD4A84E322C4C617FAC /* AppContainer.swift */; };
+		7E0AC5BD6E6E7D269B64AF00 /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = 83C9089E13A8D067998894CE /* RxCocoa */; };
+		859C017C9D901143EB2C3E14 /* KakaoAuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AB1C78E1338C9EB66143502 /* KakaoAuthenticationService.swift */; };
+		875118E456836155C5FA7148 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8258941A4486ACE305574966 /* PrimaryButton.swift */; };
+		88F9D882D12E0C22392924DE /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 256F6C7431A726D22285CC91 /* RxSwift */; };
+		8BD2EEA1353B88A5D3001D4A /* RxAuthenticationAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC8D1F38AA7E5CE87C2C533 /* RxAuthenticationAdapter.swift */; };
+		92514921FC4DF083D944D0D8 /* KakaoAuthenticationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 194BA550801C431E77E39C9B /* KakaoAuthenticationServiceTests.swift */; };
+		98DB933DF3D08EBCF9CAC20F /* NidThirdPartyLogin in Frameworks */ = {isa = PBXBuildFile; productRef = B0AADD64367F5197688CDBF3 /* NidThirdPartyLogin */; };
+		99DAFB8B80A43DC220F44553 /* KakaoSDKAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 385503425B2230DF18B63AF2 /* KakaoSDKAuth */; };
+		9D181ACAF53FA0723335CDE9 /* KakaoSDKUser in Frameworks */ = {isa = PBXBuildFile; productRef = ACB2FC38A4865C442C511B26 /* KakaoSDKUser */; };
+		9F97F846D661678CCF8DEE57 /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 93EF27CD25CE1E31B1FD223D /* RxSwift */; };
+		A9718EDB889BE47AE39AE368 /* AuthenticationCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55DA71C2F432A7CFF735FD82 /* AuthenticationCoordinatorTests.swift */; };
+		ABF7425BA211077BFF5F1B62 /* ExampleMenuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D208CD1A36679BD56B8B04C9 /* ExampleMenuViewController.swift */; };
+		BAB631ECCE976CC5682F1F01 /* UIKitLoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3FC6CF06A3397B98893C062 /* UIKitLoginViewController.swift */; };
+		BD1298AFCFE5A9D01345717E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DF75FB5ADE2A3FC6FD86C55 /* AppDelegate.swift */; };
+		C2003C009776CB68C1B2E0AE /* NaverAuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51CC9C5A5716A0B93097F67F /* NaverAuthenticationService.swift */; };
+		C6B60A170FE9554F6C9A096E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 806CDD58E4FBC806B0A9E35E /* LaunchScreen.storyboard */; };
+		D0C1E94D1027837786BA2789 /* SNSLoginUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68705EB6928C1BB6C9F7FD33 /* SNSLoginUITests.swift */; };
+		D312154689DFA7F250B8F910 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4EA25FB032FDE44D0A298517 /* Assets.xcassets */; };
+		FD0680873E4346C1D0E81D5C /* AuthenticationUIKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515DCC6C3038E6C1D77E848F /* AuthenticationUIKitView.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		017DA8CC22C34AD07B4C78F2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 449A0A9278F4F778F7832886 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 264C4E41A52396FBD76C9153;
+			remoteInfo = SNSLogin;
+		};
+		1395B7DB9368254F9154B2D0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 449A0A9278F4F778F7832886 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 264C4E41A52396FBD76C9153;
+			remoteInfo = SNSLogin;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		7625920B2B2700DF007579EA /* APIKeyConfig.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = APIKeyConfig.xcconfig; sourceTree = "<group>"; };
-		7625920D2B2701BD007579EA /* SuccessViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuccessViewController.swift; sourceTree = "<group>"; };
-		7625921C2B27F8D7007579EA /* SNSConfigurations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SNSConfigurations.swift; sourceTree = "<group>"; };
-		76C64F292B26EFA6000E0108 /* SNSLogin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SNSLogin.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		76C64F2C2B26EFA6000E0108 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		76C64F2E2B26EFA6000E0108 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		76C64F302B26EFA6000E0108 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		76C64F352B26EFA8000E0108 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		76C64F382B26EFA8000E0108 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		76C64F3A2B26EFA8000E0108 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		76C64F4D2B26F0C7000E0108 /* SNSLoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SNSLoginViewController.swift; sourceTree = "<group>"; };
-		76C64F4F2B26F0D1000E0108 /* SNSSignUpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SNSSignUpViewController.swift; sourceTree = "<group>"; };
-		76C64F522B26F10B000E0108 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
-		76C64F552B26F2D8000E0108 /* UIView+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Extension.swift"; sourceTree = "<group>"; };
-		8E3318F5FB569A4CE4580A52 /* Pods-SNSLogin.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SNSLogin.debug.xcconfig"; path = "Target Support Files/Pods-SNSLogin/Pods-SNSLogin.debug.xcconfig"; sourceTree = "<group>"; };
-		A7326332366CF23B932D7AB4 /* Pods_SNSLogin.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SNSLogin.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		F0AC7608590ED5DED7F1BE5C /* Pods-SNSLogin.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SNSLogin.release.xcconfig"; path = "Target Support Files/Pods-SNSLogin/Pods-SNSLogin.release.xcconfig"; sourceTree = "<group>"; };
+		0EC84231F6F418854374E45C /* AppConfig.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = AppConfig.xcconfig; sourceTree = "<group>"; };
+		11413A982E994895AD604741 /* SNSLogin.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SNSLogin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		15F9E8055F2BEF6FB2BEA489 /* MockAuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthenticationService.swift; sourceTree = "<group>"; };
+		194BA550801C431E77E39C9B /* KakaoAuthenticationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoAuthenticationServiceTests.swift; sourceTree = "<group>"; };
+		2DF75FB5ADE2A3FC6FD86C55 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3081C281811CF4CF61DB422E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		4EA25FB032FDE44D0A298517 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4FEB01F888A81D5012C845E6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		515DCC6C3038E6C1D77E848F /* AuthenticationUIKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationUIKitView.swift; sourceTree = "<group>"; };
+		51CC9C5A5716A0B93097F67F /* NaverAuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NaverAuthenticationService.swift; sourceTree = "<group>"; };
+		53EFDB525BEDE8ABEA4C6771 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		55DA71C2F432A7CFF735FD82 /* AuthenticationCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationCoordinatorTests.swift; sourceTree = "<group>"; };
+		5AACABF3A5AAB03BE8509E53 /* Secrets.xcconfig.example */ = {isa = PBXFileReference; path = Secrets.xcconfig.example; sourceTree = "<group>"; };
+		5FC162B4D58F3A6FFD5BB535 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		68705EB6928C1BB6C9F7FD33 /* SNSLoginUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SNSLoginUITests.swift; sourceTree = "<group>"; };
+		6AB1C78E1338C9EB66143502 /* KakaoAuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoAuthenticationService.swift; sourceTree = "<group>"; };
+		6EC8D1F38AA7E5CE87C2C533 /* RxAuthenticationAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RxAuthenticationAdapter.swift; sourceTree = "<group>"; };
+		768CAAD4A84E322C4C617FAC /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		8258941A4486ACE305574966 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		83F5A095B0977C93A5DE583B /* AuthenticationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationModels.swift; sourceTree = "<group>"; };
+		9B27FC79A2FD6B7641ABA0DC /* SNSLoginTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SNSLoginTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A280104274BED2AD5FCA954E /* AppConfigurationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfigurationTests.swift; sourceTree = "<group>"; };
+		C14AD7EB4ABDCFE72364C4AC /* AuthenticationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationCoordinator.swift; sourceTree = "<group>"; };
+		D208CD1A36679BD56B8B04C9 /* ExampleMenuViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExampleMenuViewController.swift; sourceTree = "<group>"; };
+		D42B8D371E5D2190AA417C51 /* RxLoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RxLoginViewController.swift; sourceTree = "<group>"; };
+		E3FC6CF06A3397B98893C062 /* UIKitLoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIKitLoginViewController.swift; sourceTree = "<group>"; };
+		E4DC54CDC2064C5563C02E31 /* SwiftUILoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUILoginView.swift; sourceTree = "<group>"; };
+		EE37F2D9A9994BC6B9A892A0 /* SNSLoginUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SNSLoginUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		76C64F262B26EFA6000E0108 /* Frameworks */ = {
+		625FCFB466ECA5195A94CB73 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				762592132B270500007579EA /* KakaoSDKAuth in Frameworks */,
-				76C64F482B26EFFE000E0108 /* RxCocoa in Frameworks */,
-				76C64F422B26EFBD000E0108 /* Then in Frameworks */,
-				762592152B270500007579EA /* KakaoSDKCert in Frameworks */,
-				76C64F4C2B26EFFE000E0108 /* RxSwift in Frameworks */,
-				76C64F4A2B26EFFE000E0108 /* RxRelay in Frameworks */,
-				762592602B283EAB007579EA /* Pods_SNSLogin.framework in Frameworks */,
-				76C64F452B26EFC8000E0108 /* SnapKit in Frameworks */,
-				762592112B270500007579EA /* KakaoSDK in Frameworks */,
-				762592192B270500007579EA /* KakaoSDKCommon in Frameworks */,
-				762592172B270500007579EA /* KakaoSDKCertCore in Frameworks */,
+				9F97F846D661678CCF8DEE57 /* RxSwift in Frameworks */,
+				7E0AC5BD6E6E7D269B64AF00 /* RxCocoa in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90774785BB89B2FD83AA2CC9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E1BC4F7361C90B7E2CF945C /* KakaoSDKCommon in Frameworks */,
+				99DAFB8B80A43DC220F44553 /* KakaoSDKAuth in Frameworks */,
+				9D181ACAF53FA0723335CDE9 /* KakaoSDKUser in Frameworks */,
+				98DB933DF3D08EBCF9CAC20F /* NidThirdPartyLogin in Frameworks */,
+				88F9D882D12E0C22392924DE /* RxSwift in Frameworks */,
+				10EE3CCA67CC0A456EB57291 /* RxCocoa in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		26ACDE251F5AD537FC17B6CB /* Pods */ = {
+		18E19F0E7F2A3BB209D4EF44 /* SNSLogin */ = {
 			isa = PBXGroup;
 			children = (
-				8E3318F5FB569A4CE4580A52 /* Pods-SNSLogin.debug.xcconfig */,
-				F0AC7608590ED5DED7F1BE5C /* Pods-SNSLogin.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
-		72E14ABC1E63061466CAF4ED /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				A7326332366CF23B932D7AB4 /* Pods_SNSLogin.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		7625921B2B27F8C2007579EA /* Configurations */ = {
-			isa = PBXGroup;
-			children = (
-				7625921C2B27F8D7007579EA /* SNSConfigurations.swift */,
-			);
-			path = Configurations;
-			sourceTree = "<group>";
-		};
-		76C64F202B26EFA6000E0108 = {
-			isa = PBXGroup;
-			children = (
-				76C64F2B2B26EFA6000E0108 /* SNSLogin */,
-				76C64F2A2B26EFA6000E0108 /* Products */,
-				26ACDE251F5AD537FC17B6CB /* Pods */,
-				72E14ABC1E63061466CAF4ED /* Frameworks */,
-			);
-			sourceTree = "<group>";
-		};
-		76C64F2A2B26EFA6000E0108 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				76C64F292B26EFA6000E0108 /* SNSLogin.app */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		76C64F2B2B26EFA6000E0108 /* SNSLogin */ = {
-			isa = PBXGroup;
-			children = (
-				76C64F582B26F480000E0108 /* Support */,
-				76C64F572B26F46D000E0108 /* Screens */,
-				76C64F542B26F2C6000E0108 /* Helper */,
-				76C64F512B26F0EE000E0108 /* CustomViews */,
-				76C64F3A2B26EFA8000E0108 /* Info.plist */,
-				7625920B2B2700DF007579EA /* APIKeyConfig.xcconfig */,
-				7625921B2B27F8C2007579EA /* Configurations */,
+				3703FB6E66045F8EFAFE6FC9 /* Authentication */,
+				BD72C23B4CBA62E5205A22FF /* Configurations */,
+				4580C41889CB95F683CFC77C /* CustomViews */,
+				26A8C6CE6792D61BC48D751B /* Screens */,
+				B4D66B90C8ECF65701530F31 /* Support */,
 			);
 			path = SNSLogin;
 			sourceTree = "<group>";
 		};
-		76C64F512B26F0EE000E0108 /* CustomViews */ = {
+		26A8C6CE6792D61BC48D751B /* Screens */ = {
 			isa = PBXGroup;
 			children = (
-				76C64F522B26F10B000E0108 /* PrimaryButton.swift */,
-			);
-			path = CustomViews;
-			sourceTree = "<group>";
-		};
-		76C64F542B26F2C6000E0108 /* Helper */ = {
-			isa = PBXGroup;
-			children = (
-				76C64F552B26F2D8000E0108 /* UIView+Extension.swift */,
-			);
-			path = Helper;
-			sourceTree = "<group>";
-		};
-		76C64F572B26F46D000E0108 /* Screens */ = {
-			isa = PBXGroup;
-			children = (
-				76C64F302B26EFA6000E0108 /* ViewController.swift */,
-				76C64F4D2B26F0C7000E0108 /* SNSLoginViewController.swift */,
-				76C64F4F2B26F0D1000E0108 /* SNSSignUpViewController.swift */,
-				7625920D2B2701BD007579EA /* SuccessViewController.swift */,
+				515DCC6C3038E6C1D77E848F /* AuthenticationUIKitView.swift */,
+				D208CD1A36679BD56B8B04C9 /* ExampleMenuViewController.swift */,
+				D42B8D371E5D2190AA417C51 /* RxLoginViewController.swift */,
+				E4DC54CDC2064C5563C02E31 /* SwiftUILoginView.swift */,
+				E3FC6CF06A3397B98893C062 /* UIKitLoginViewController.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
 		};
-		76C64F582B26F480000E0108 /* Support */ = {
+		3703FB6E66045F8EFAFE6FC9 /* Authentication */ = {
 			isa = PBXGroup;
 			children = (
-				76C64F2C2B26EFA6000E0108 /* AppDelegate.swift */,
-				76C64F2E2B26EFA6000E0108 /* SceneDelegate.swift */,
-				76C64F352B26EFA8000E0108 /* Assets.xcassets */,
-				76C64F372B26EFA8000E0108 /* LaunchScreen.storyboard */,
+				768CAAD4A84E322C4C617FAC /* AppContainer.swift */,
+				C14AD7EB4ABDCFE72364C4AC /* AuthenticationCoordinator.swift */,
+				83F5A095B0977C93A5DE583B /* AuthenticationModels.swift */,
+				6AB1C78E1338C9EB66143502 /* KakaoAuthenticationService.swift */,
+				15F9E8055F2BEF6FB2BEA489 /* MockAuthenticationService.swift */,
+				51CC9C5A5716A0B93097F67F /* NaverAuthenticationService.swift */,
+				6EC8D1F38AA7E5CE87C2C533 /* RxAuthenticationAdapter.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		4580C41889CB95F683CFC77C /* CustomViews */ = {
+			isa = PBXGroup;
+			children = (
+				8258941A4486ACE305574966 /* PrimaryButton.swift */,
+			);
+			path = CustomViews;
+			sourceTree = "<group>";
+		};
+		502D6C1C31F661601485A207 /* SNSLoginTests */ = {
+			isa = PBXGroup;
+			children = (
+				A280104274BED2AD5FCA954E /* AppConfigurationTests.swift */,
+				55DA71C2F432A7CFF735FD82 /* AuthenticationCoordinatorTests.swift */,
+				194BA550801C431E77E39C9B /* KakaoAuthenticationServiceTests.swift */,
+			);
+			path = SNSLoginTests;
+			sourceTree = "<group>";
+		};
+		508529E3D8756FC1BBB9B817 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				11413A982E994895AD604741 /* SNSLogin.app */,
+				9B27FC79A2FD6B7641ABA0DC /* SNSLoginTests.xctest */,
+				EE37F2D9A9994BC6B9A892A0 /* SNSLoginUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		60970AB9C19CAB68DC4978A2 /* SNSLoginUITests */ = {
+			isa = PBXGroup;
+			children = (
+				68705EB6928C1BB6C9F7FD33 /* SNSLoginUITests.swift */,
+			);
+			path = SNSLoginUITests;
+			sourceTree = "<group>";
+		};
+		B4D66B90C8ECF65701530F31 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				2DF75FB5ADE2A3FC6FD86C55 /* AppDelegate.swift */,
+				4EA25FB032FDE44D0A298517 /* Assets.xcassets */,
+				3081C281811CF4CF61DB422E /* SceneDelegate.swift */,
+				806CDD58E4FBC806B0A9E35E /* LaunchScreen.storyboard */,
 			);
 			path = Support;
+			sourceTree = "<group>";
+		};
+		BD72C23B4CBA62E5205A22FF /* Configurations */ = {
+			isa = PBXGroup;
+			children = (
+				0EC84231F6F418854374E45C /* AppConfig.xcconfig */,
+				53EFDB525BEDE8ABEA4C6771 /* AppConfiguration.swift */,
+				5AACABF3A5AAB03BE8509E53 /* Secrets.xcconfig.example */,
+			);
+			path = Configurations;
+			sourceTree = "<group>";
+		};
+		DE03555A0BE235C06DF869B7 = {
+			isa = PBXGroup;
+			children = (
+				5FC162B4D58F3A6FFD5BB535 /* README.md */,
+				18E19F0E7F2A3BB209D4EF44 /* SNSLogin */,
+				502D6C1C31F661601485A207 /* SNSLoginTests */,
+				60970AB9C19CAB68DC4978A2 /* SNSLoginUITests */,
+				508529E3D8756FC1BBB9B817 /* Products */,
+			);
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		76C64F282B26EFA6000E0108 /* SNSLogin */ = {
+		1D2ED0429D2CFD4129FD0F58 /* SNSLoginTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 76C64F3D2B26EFA8000E0108 /* Build configuration list for PBXNativeTarget "SNSLogin" */;
+			buildConfigurationList = 51D7F971C9DF7728F95EB1D8 /* Build configuration list for PBXNativeTarget "SNSLoginTests" */;
 			buildPhases = (
-				CC855C458E9451499D3513CE /* [CP] Check Pods Manifest.lock */,
-				76C64F252B26EFA6000E0108 /* Sources */,
-				76C64F262B26EFA6000E0108 /* Frameworks */,
-				76C64F272B26EFA6000E0108 /* Resources */,
-				CD119404F9B28A1740840AF5 /* [CP] Embed Pods Frameworks */,
-				762592652B284054007579EA /* NaverLogin */,
+				C4AA3D63AA22BC9FB1011D87 /* Sources */,
+				625FCFB466ECA5195A94CB73 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E4392E7B5D473C307C949C72 /* PBXTargetDependency */,
+			);
+			name = SNSLoginTests;
+			packageProductDependencies = (
+				93EF27CD25CE1E31B1FD223D /* RxSwift */,
+				83C9089E13A8D067998894CE /* RxCocoa */,
+			);
+			productName = SNSLoginTests;
+			productReference = 9B27FC79A2FD6B7641ABA0DC /* SNSLoginTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		264C4E41A52396FBD76C9153 /* SNSLogin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 79F607E50BBDEDEBBE924511 /* Build configuration list for PBXNativeTarget "SNSLogin" */;
+			buildPhases = (
+				E98FC8AFC44FBE4126423A7E /* Sources */,
+				C80E529937100A58D8FC3E9B /* Resources */,
+				90774785BB89B2FD83AA2CC9 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -188,156 +257,157 @@
 			);
 			name = SNSLogin;
 			packageProductDependencies = (
-				76C64F412B26EFBD000E0108 /* Then */,
-				76C64F442B26EFC8000E0108 /* SnapKit */,
-				76C64F472B26EFFE000E0108 /* RxCocoa */,
-				76C64F492B26EFFE000E0108 /* RxRelay */,
-				76C64F4B2B26EFFE000E0108 /* RxSwift */,
-				762592102B270500007579EA /* KakaoSDK */,
-				762592122B270500007579EA /* KakaoSDKAuth */,
-				762592142B270500007579EA /* KakaoSDKCert */,
-				762592162B270500007579EA /* KakaoSDKCertCore */,
-				762592182B270500007579EA /* KakaoSDKCommon */,
+				C0EC8E7C8F1AC04CDA48134C /* KakaoSDKCommon */,
+				385503425B2230DF18B63AF2 /* KakaoSDKAuth */,
+				ACB2FC38A4865C442C511B26 /* KakaoSDKUser */,
+				B0AADD64367F5197688CDBF3 /* NidThirdPartyLogin */,
+				256F6C7431A726D22285CC91 /* RxSwift */,
+				114203B2629C8DCC8813AB7C /* RxCocoa */,
 			);
 			productName = SNSLogin;
-			productReference = 76C64F292B26EFA6000E0108 /* SNSLogin.app */;
+			productReference = 11413A982E994895AD604741 /* SNSLogin.app */;
 			productType = "com.apple.product-type.application";
+		};
+		B5806EC9FA3FFDF837405C4D /* SNSLoginUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34BBBFFC1CB1CBE7D41C1A39 /* Build configuration list for PBXNativeTarget "SNSLoginUITests" */;
+			buildPhases = (
+				98DDC6F8C85F79D9FD712FB7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00B8E7ECBA7474824847C705 /* PBXTargetDependency */,
+			);
+			name = SNSLoginUITests;
+			packageProductDependencies = (
+			);
+			productName = SNSLoginUITests;
+			productReference = EE37F2D9A9994BC6B9A892A0 /* SNSLoginUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		76C64F212B26EFA6000E0108 /* Project object */ = {
+		449A0A9278F4F778F7832886 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
-				LastUpgradeCheck = 1500;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					76C64F282B26EFA6000E0108 = {
-						CreatedOnToolsVersion = 15.0.1;
+					1D2ED0429D2CFD4129FD0F58 = {
+						DevelopmentTeam = 5FG8AK3G25;
+					};
+					264C4E41A52396FBD76C9153 = {
+						DevelopmentTeam = 5FG8AK3G25;
+						ProvisioningStyle = Automatic;
+					};
+					B5806EC9FA3FFDF837405C4D = {
+						DevelopmentTeam = 5FG8AK3G25;
+						TestTargetID = 264C4E41A52396FBD76C9153;
 					};
 				};
 			};
-			buildConfigurationList = 76C64F242B26EFA6000E0108 /* Build configuration list for PBXProject "SNSLogin" */;
-			compatibilityVersion = "Xcode 14.0";
+			buildConfigurationList = C22D7D5CB8855516CFAADD37 /* Build configuration list for PBXProject "SNSLogin" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = 76C64F202B26EFA6000E0108;
+			mainGroup = DE03555A0BE235C06DF869B7;
+			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				76C64F402B26EFBD000E0108 /* XCRemoteSwiftPackageReference "Then" */,
-				76C64F432B26EFC8000E0108 /* XCRemoteSwiftPackageReference "SnapKit" */,
-				76C64F462B26EFFE000E0108 /* XCRemoteSwiftPackageReference "RxSwift" */,
-				7625920F2B270500007579EA /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */,
+				EE08BBD413ED060F18500A81 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */,
+				95DD96ACEF6B7524F237E49B /* XCRemoteSwiftPackageReference "naveridlogin-sdk-ios-swift" */,
+				53F1F858311A538EB9A0AD61 /* XCRemoteSwiftPackageReference "RxSwift" */,
 			);
-			productRefGroup = 76C64F2A2B26EFA6000E0108 /* Products */;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 508529E3D8756FC1BBB9B817 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				76C64F282B26EFA6000E0108 /* SNSLogin */,
+				264C4E41A52396FBD76C9153 /* SNSLogin */,
+				1D2ED0429D2CFD4129FD0F58 /* SNSLoginTests */,
+				B5806EC9FA3FFDF837405C4D /* SNSLoginUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		76C64F272B26EFA6000E0108 /* Resources */ = {
+		C80E529937100A58D8FC3E9B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				76C64F392B26EFA8000E0108 /* LaunchScreen.storyboard in Resources */,
-				76C64F362B26EFA8000E0108 /* Assets.xcassets in Resources */,
+				D312154689DFA7F250B8F910 /* Assets.xcassets in Resources */,
+				C6B60A170FE9554F6C9A096E /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		762592652B284054007579EA /* NaverLogin */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 12;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			name = NaverLogin;
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "# 프로젝트 루트 디렉토리에 대한 상대 경로 정의\nPROJECT_DIR=\"${SRCROOT}\"\n\n# 경로 정의\nCONFIG_FILE=\"${PROJECT_DIR}/SNSLogin/APIKeyConfig.xcconfig\"\n\n# 기본 헤더\nHEADER_PATH=\"${PROJECT_DIR}/Pods/naveridlogin-sdk-ios/NaverThirdPartyLogin.xcframework/ios-arm64/NaverThirdPartyLogin.framework/Headers\"\nHEADER_FILE=\"$HEADER_PATH/NaverThirdPartyConstantsForApp.h\"\n\n# intel 헤더\nHEADER_PATH_INTEL=\"${PROJECT_DIR}/Pods/naveridlogin-sdk-ios/NaverThirdPartyLogin.xcframework/ios-arm64_x86_64-simulator/NaverThirdPartyLogin.framework/Headers\"\nHEADER_FILE_INTEL=\"$HEADER_PATH_INTEL/NaverThirdPartyConstantsForApp.h\"\n\n# .xcconfig 변수 추출\nif [ -f \"$CONFIG_FILE\" ]; then\n    eval \"$(grep -v '^#' \"$CONFIG_FILE\" | xargs -I {} echo export '{}')\"\nelse\n    echo \"Error: Config file not found at path: $CONFIG_FILE\"\n    exit 1\nfi\n\n# HEADER_FILE 찾기\nif [ ! -f \"$HEADER_FILE\" ]; then\n    echo \"Error: Header file not found at path: $HEADER_FILE\"\n    exit 1\nfi\n\n# HEADER_FILE Intel 찾기\nif [ ! -f \"$HEADER_FILE_INTEL\" ]; then\n    echo \"Error: Header file not found at path: $HEADER_FILE_INTEL\"\n    exit 1\nfi\n\n# HEADER_FILE 변수 대체\nsed -i '' \"s/kServiceAppUrlScheme    @\\\"[^\\\"]*\\\"/kServiceAppUrlScheme    @\\\"$NAVER_APP_URL_SCHEME\\\"/g\" \"$HEADER_FILE\"\nsed -i '' \"s/kConsumerKey            @\\\"[^\\\"]*\\\"/kConsumerKey            @\\\"$NAVER_CONSUMER_KEY\\\"/g\" \"$HEADER_FILE\"\nsed -i '' \"s/kConsumerSecret         @\\\"[^\\\"]*\\\"/kConsumerSecret         @\\\"$NAVER_CONSUMER_SECRET\\\"/g\" \"$HEADER_FILE\"\nsed -i '' \"s/kServiceAppName         @\\\"[^\\\"]*\\\"/kServiceAppName         @\\\"$NAVER_SERVICE_APP_NAME\\\"/g\" \"$HEADER_FILE\"\n\n# HEADER_FILE Intel 변수 대체\nsed -i '' \"s/kServiceAppUrlScheme    @\\\"[^\\\"]*\\\"/kServiceAppUrlScheme    @\\\"$NAVER_APP_URL_SCHEME\\\"/g\" \"$HEADER_FILE_INTEL\"\nsed -i '' \"s/kConsumerKey            @\\\"[^\\\"]*\\\"/kConsumerKey            @\\\"$NAVER_CONSUMER_KEY\\\"/g\" \"$HEADER_FILE_INTEL\"\nsed -i '' \"s/kConsumerSecret         @\\\"[^\\\"]*\\\"/kConsumerSecret         @\\\"$NAVER_CONSUMER_SECRET\\\"/g\" \"$HEADER_FILE_INTEL\"\nsed -i '' \"s/kServiceAppName         @\\\"[^\\\"]*\\\"/kServiceAppName         @\\\"$NAVER_SERVICE_APP_NAME\\\"/g\" \"$HEADER_FILE_INTEL\"\n";
-		};
-		CC855C458E9451499D3513CE /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-SNSLogin-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		CD119404F9B28A1740840AF5 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-SNSLogin/Pods-SNSLogin-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-SNSLogin/Pods-SNSLogin-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SNSLogin/Pods-SNSLogin-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
-		76C64F252B26EFA6000E0108 /* Sources */ = {
+		98DDC6F8C85F79D9FD712FB7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				76C64F532B26F10B000E0108 /* PrimaryButton.swift in Sources */,
-				7625920E2B2701BD007579EA /* SuccessViewController.swift in Sources */,
-				76C64F562B26F2D8000E0108 /* UIView+Extension.swift in Sources */,
-				76C64F312B26EFA6000E0108 /* ViewController.swift in Sources */,
-				7625921D2B27F8D7007579EA /* SNSConfigurations.swift in Sources */,
-				76C64F2D2B26EFA6000E0108 /* AppDelegate.swift in Sources */,
-				76C64F2F2B26EFA6000E0108 /* SceneDelegate.swift in Sources */,
-				76C64F502B26F0D1000E0108 /* SNSSignUpViewController.swift in Sources */,
-				76C64F4E2B26F0C7000E0108 /* SNSLoginViewController.swift in Sources */,
+				D0C1E94D1027837786BA2789 /* SNSLoginUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4AA3D63AA22BC9FB1011D87 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54BEA78AAEE043217EB8FA34 /* AppConfigurationTests.swift in Sources */,
+				A9718EDB889BE47AE39AE368 /* AuthenticationCoordinatorTests.swift in Sources */,
+				92514921FC4DF083D944D0D8 /* KakaoAuthenticationServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E98FC8AFC44FBE4126423A7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20533B89CC51095C912DAE9A /* AppConfiguration.swift in Sources */,
+				6946479892C11C73033E2233 /* AppContainer.swift in Sources */,
+				BD1298AFCFE5A9D01345717E /* AppDelegate.swift in Sources */,
+				682D92CE1C391D2EA878333D /* AuthenticationCoordinator.swift in Sources */,
+				360D40F4247A8934DDAB2B85 /* AuthenticationModels.swift in Sources */,
+				FD0680873E4346C1D0E81D5C /* AuthenticationUIKitView.swift in Sources */,
+				ABF7425BA211077BFF5F1B62 /* ExampleMenuViewController.swift in Sources */,
+				859C017C9D901143EB2C3E14 /* KakaoAuthenticationService.swift in Sources */,
+				574819A985502B0B1E4D4A3C /* MockAuthenticationService.swift in Sources */,
+				C2003C009776CB68C1B2E0AE /* NaverAuthenticationService.swift in Sources */,
+				875118E456836155C5FA7148 /* PrimaryButton.swift in Sources */,
+				8BD2EEA1353B88A5D3001D4A /* RxAuthenticationAdapter.swift in Sources */,
+				5D65784647398EA090C1F8EA /* RxLoginViewController.swift in Sources */,
+				3D5FAD88333167E128CAABD0 /* SceneDelegate.swift in Sources */,
+				38F8A1196C15177BDBF8897A /* SwiftUILoginView.swift in Sources */,
+				BAB631ECCE976CC5682F1F01 /* UIKitLoginViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		00B8E7ECBA7474824847C705 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 264C4E41A52396FBD76C9153 /* SNSLogin */;
+			targetProxy = 017DA8CC22C34AD07B4C78F2 /* PBXContainerItemProxy */;
+		};
+		E4392E7B5D473C307C949C72 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 264C4E41A52396FBD76C9153 /* SNSLogin */;
+			targetProxy = 1395B7DB9368254F9154B2D0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin PBXVariantGroup section */
-		76C64F372B26EFA8000E0108 /* LaunchScreen.storyboard */ = {
+		806CDD58E4FBC806B0A9E35E /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				76C64F382B26EFA8000E0108 /* Base */,
+				4FEB01F888A81D5012C845E6 /* Base */,
 			);
 			name = LaunchScreen.storyboard;
 			sourceTree = "<group>";
@@ -345,77 +415,14 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		76C64F3B2B26EFA8000E0108 /* Debug */ = {
+		004058E30944B9B9F07A647F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-			};
-			name = Debug;
-		};
-		76C64F3C2B26EFA8000E0108 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -443,10 +450,10 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 5FG8AK3G25;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -455,179 +462,314 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				VALIDATE_PRODUCT = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
-		76C64F3E2B26EFA8000E0108 /* Debug */ = {
+		25BF6C614CF600648449D72A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8E3318F5FB569A4CE4580A52 /* Pods-SNSLogin.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sookim.SNSLoginTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SNSLogin.app/SNSLogin";
+			};
+			name = Release;
+		};
+		35200BD3C6452760420E6D7A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0EC84231F6F418854374E45C /* AppConfig.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5FG8AK3G25;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = SNSLogin/Info.plist;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.sookim.SNSLogin;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		76C64F3F2B26EFA8000E0108 /* Release */ = {
+		50C0AFC019D8EA8D2AA5FEA2 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F0AC7608590ED5DED7F1BE5C /* Pods-SNSLogin.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sookim.SNSLoginUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SNSLogin;
+			};
+			name = Release;
+		};
+		5F1AE9E828C22F72B4ACC24C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0EC84231F6F418854374E45C /* AppConfig.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5FG8AK3G25;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = SNSLogin/Info.plist;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.sookim.SNSLogin;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
+		D63B8C0EE24A41808DF14A0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sookim.SNSLoginTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SNSLogin.app/SNSLogin";
+			};
+			name = Debug;
+		};
+		E2B90955D78EF2320838F860 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sookim.SNSLoginUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SNSLogin;
+			};
+			name = Debug;
+		};
+		E4741E8AD6848C583C6F4500 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 5FG8AK3G25;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		76C64F242B26EFA6000E0108 /* Build configuration list for PBXProject "SNSLogin" */ = {
+		34BBBFFC1CB1CBE7D41C1A39 /* Build configuration list for PBXNativeTarget "SNSLoginUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				76C64F3B2B26EFA8000E0108 /* Debug */,
-				76C64F3C2B26EFA8000E0108 /* Release */,
+				E2B90955D78EF2320838F860 /* Debug */,
+				50C0AFC019D8EA8D2AA5FEA2 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		76C64F3D2B26EFA8000E0108 /* Build configuration list for PBXNativeTarget "SNSLogin" */ = {
+		51D7F971C9DF7728F95EB1D8 /* Build configuration list for PBXNativeTarget "SNSLoginTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				76C64F3E2B26EFA8000E0108 /* Debug */,
-				76C64F3F2B26EFA8000E0108 /* Release */,
+				D63B8C0EE24A41808DF14A0A /* Debug */,
+				25BF6C614CF600648449D72A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
+		};
+		79F607E50BBDEDEBBE924511 /* Build configuration list for PBXNativeTarget "SNSLogin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35200BD3C6452760420E6D7A /* Debug */,
+				5F1AE9E828C22F72B4ACC24C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C22D7D5CB8855516CFAADD37 /* Build configuration list for PBXProject "SNSLogin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4741E8AD6848C583C6F4500 /* Debug */,
+				004058E30944B9B9F07A647F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		7625920F2B270500007579EA /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/kakao/kakao-ios-sdk";
-			requirement = {
-				branch = master;
-				kind = branch;
-			};
-		};
-		76C64F402B26EFBD000E0108 /* XCRemoteSwiftPackageReference "Then" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/devxoul/Then.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 3.0.0;
-			};
-		};
-		76C64F432B26EFC8000E0108 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 5.6.0;
-			};
-		};
-		76C64F462B26EFFE000E0108 /* XCRemoteSwiftPackageReference "RxSwift" */ = {
+		53F1F858311A538EB9A0AD61 /* XCRemoteSwiftPackageReference "RxSwift" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/ReactiveX/RxSwift.git";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 6.6.0;
+				kind = exactVersion;
+				version = 6.10.2;
+			};
+		};
+		95DD96ACEF6B7524F237E49B /* XCRemoteSwiftPackageReference "naveridlogin-sdk-ios-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/naver/naveridlogin-sdk-ios-swift";
+			requirement = {
+				kind = exactVersion;
+				version = 5.1.0;
+			};
+		};
+		EE08BBD413ED060F18500A81 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kakao/kakao-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 2.28.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		762592102B270500007579EA /* KakaoSDK */ = {
+		114203B2629C8DCC8813AB7C /* RxCocoa */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 7625920F2B270500007579EA /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
-			productName = KakaoSDK;
-		};
-		762592122B270500007579EA /* KakaoSDKAuth */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 7625920F2B270500007579EA /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
-			productName = KakaoSDKAuth;
-		};
-		762592142B270500007579EA /* KakaoSDKCert */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 7625920F2B270500007579EA /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
-			productName = KakaoSDKCert;
-		};
-		762592162B270500007579EA /* KakaoSDKCertCore */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 7625920F2B270500007579EA /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
-			productName = KakaoSDKCertCore;
-		};
-		762592182B270500007579EA /* KakaoSDKCommon */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 7625920F2B270500007579EA /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
-			productName = KakaoSDKCommon;
-		};
-		76C64F412B26EFBD000E0108 /* Then */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 76C64F402B26EFBD000E0108 /* XCRemoteSwiftPackageReference "Then" */;
-			productName = Then;
-		};
-		76C64F442B26EFC8000E0108 /* SnapKit */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 76C64F432B26EFC8000E0108 /* XCRemoteSwiftPackageReference "SnapKit" */;
-			productName = SnapKit;
-		};
-		76C64F472B26EFFE000E0108 /* RxCocoa */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 76C64F462B26EFFE000E0108 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			package = 53F1F858311A538EB9A0AD61 /* XCRemoteSwiftPackageReference "RxSwift" */;
 			productName = RxCocoa;
 		};
-		76C64F492B26EFFE000E0108 /* RxRelay */ = {
+		256F6C7431A726D22285CC91 /* RxSwift */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 76C64F462B26EFFE000E0108 /* XCRemoteSwiftPackageReference "RxSwift" */;
-			productName = RxRelay;
-		};
-		76C64F4B2B26EFFE000E0108 /* RxSwift */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 76C64F462B26EFFE000E0108 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			package = 53F1F858311A538EB9A0AD61 /* XCRemoteSwiftPackageReference "RxSwift" */;
 			productName = RxSwift;
+		};
+		385503425B2230DF18B63AF2 /* KakaoSDKAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EE08BBD413ED060F18500A81 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKAuth;
+		};
+		83C9089E13A8D067998894CE /* RxCocoa */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 53F1F858311A538EB9A0AD61 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxCocoa;
+		};
+		93EF27CD25CE1E31B1FD223D /* RxSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 53F1F858311A538EB9A0AD61 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxSwift;
+		};
+		ACB2FC38A4865C442C511B26 /* KakaoSDKUser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EE08BBD413ED060F18500A81 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKUser;
+		};
+		B0AADD64367F5197688CDBF3 /* NidThirdPartyLogin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 95DD96ACEF6B7524F237E49B /* XCRemoteSwiftPackageReference "naveridlogin-sdk-ios-swift" */;
+			productName = NidThirdPartyLogin;
+		};
+		C0EC8E7C8F1AC04CDA48134C /* KakaoSDKCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EE08BBD413ED060F18500A81 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKCommon;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 76C64F212B26EFA6000E0108 /* Project object */;
+	rootObject = 449A0A9278F4F778F7832886 /* Project object */;
 }

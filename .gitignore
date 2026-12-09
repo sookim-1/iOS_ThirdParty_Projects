@@ -292,4 +292,4 @@ Session.vim
 tags
 
 SNSLogin/SNSLogin/APIKey.swift
-SNSLogin/SNSLogin/APIKeyConfig.xcconfig
+SNSLogin/SNSLogin/Configurations/Secrets.xcconfig

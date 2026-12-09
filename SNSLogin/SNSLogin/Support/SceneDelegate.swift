@@ -6,10 +6,8 @@
 //
 
 import UIKit
-import KakaoSDKAuth
-import NaverThirdPartyLogin
 
-class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
 
@@ -18,9 +16,13 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         guard let windowScene = (scene as? UIWindowScene) else { return }
         window = UIWindow(windowScene: windowScene)
         
-        let vc = ViewController()
-        window?.rootViewController = UINavigationController(rootViewController: vc)
+        let rootViewController = ExampleMenuViewController(
+            coordinator: AppContainer.shared.authenticationCoordinator
+        )
+        window?.rootViewController = UINavigationController(rootViewController: rootViewController)
         window?.makeKeyAndVisible()
+
+        handleOpenURLContexts(connectionOptions.urlContexts)
     }
 
     func sceneDidDisconnect(_ scene: UIScene) {
@@ -39,14 +41,13 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
-        if let url = URLContexts.first?.url {
-            if (AuthApi.isKakaoTalkLoginUrl(url)) {
-                _ = AuthController.handleOpenUrl(url: url)
-            }
+        handleOpenURLContexts(URLContexts)
+    }
+
+    private func handleOpenURLContexts(_ URLContexts: Set<UIOpenURLContext>) {
+        for context in URLContexts where AppContainer.shared.handleOpenURL(context.url) {
+            return
         }
-        
-        NaverThirdPartyLoginConnection.getSharedInstance()?.receiveAccessToken(URLContexts.first?.url)
     }
     
 }
-

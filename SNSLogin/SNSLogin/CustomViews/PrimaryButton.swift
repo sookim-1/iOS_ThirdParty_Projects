@@ -6,37 +6,37 @@
 //
 
 import UIKit
-import SnapKit
-import Then
 
-class PrimaryButton: UIButton {
-
-    override init(frame: CGRect) {
-        super.init(frame: frame)
-        
-        configure()
-    }
-    
+final class PrimaryButton: UIButton {
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
     }
-    
-    convenience init(backgroundColor: UIColor, title
-         : String) {
+
+    convenience init(
+        title: String,
+        color: UIColor,
+        foregroundColor: UIColor = .white,
+        accessibilityIdentifier: String? = nil
+    ) {
         self.init(frame: .zero)
-        
-        set(backgroundColor: backgroundColor, title: title)
+        configure(title: title, color: color, foregroundColor: foregroundColor)
+        self.accessibilityIdentifier = accessibilityIdentifier
     }
-    
-    private func configure() {
-        self.layer.cornerRadius = 10
-        self.setTitleColor(.white, for: .normal)
-        self.titleLabel?.font = UIFont.preferredFont(forTextStyle: .headline)
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        translatesAutoresizingMaskIntoConstraints = false
+        heightAnchor.constraint(greaterThanOrEqualToConstant: 48).isActive = true
     }
-    
-    private func set(backgroundColor: UIColor, title: String) {
-        self.backgroundColor = backgroundColor
-        self.setTitle(title, for: .normal)
+
+    private func configure(title: String, color: UIColor, foregroundColor: UIColor) {
+        var configuration = UIButton.Configuration.filled()
+        configuration.title = title
+        configuration.baseBackgroundColor = color
+        configuration.baseForegroundColor = foregroundColor
+        configuration.cornerStyle = .medium
+        configuration.contentInsets = NSDirectionalEdgeInsets(top: 12, leading: 16, bottom: 12, trailing: 16)
+        self.configuration = configuration
+        titleLabel?.font = .preferredFont(forTextStyle: .headline)
     }
-    
 }

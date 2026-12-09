@@ -1,0 +1,11 @@
+// Safe, intentionally invalid defaults keep a fresh clone buildable.
+// Copy Secrets.xcconfig.example to Secrets.xcconfig and replace the values.
+
+KAKAO_NATIVE_APP_KEY = YOUR_KAKAO_NATIVE_APP_KEY
+
+NAVER_CLIENT_ID = YOUR_NAVER_CLIENT_ID
+NAVER_CLIENT_SECRET = YOUR_NAVER_CLIENT_SECRET
+NAVER_APP_URL_SCHEME = com.sookim.SNSLogin.naver
+NAVER_SERVICE_APP_NAME = SNSLogin
+
+#include? "Secrets.xcconfig"

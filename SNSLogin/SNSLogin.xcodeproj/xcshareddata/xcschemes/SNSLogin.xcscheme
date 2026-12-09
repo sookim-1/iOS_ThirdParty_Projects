@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1500"
+   LastUpgradeVersion = "1600"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
-      buildImplicitDependencies = "YES">
+      buildImplicitDependencies = "YES"
+      runPostActionsOnFailure = "NO">
       <BuildActionEntries>
          <BuildActionEntry
             buildForTesting = "YES"
@@ -14,9 +15,37 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "76C64F282B26EFA6000E0108"
+               BlueprintIdentifier = "264C4E41A52396FBD76C9153"
                BuildableName = "SNSLogin.app"
                BlueprintName = "SNSLogin"
+               ReferencedContainer = "container:SNSLogin.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "1D2ED0429D2CFD4129FD0F58"
+               BuildableName = "SNSLoginTests.xctest"
+               BlueprintName = "SNSLoginTests"
+               ReferencedContainer = "container:SNSLogin.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "B5806EC9FA3FFDF837405C4D"
+               BuildableName = "SNSLoginUITests.xctest"
+               BlueprintName = "SNSLoginUITests"
                ReferencedContainer = "container:SNSLogin.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -27,7 +56,43 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES"
-      shouldAutocreateTestPlan = "YES">
+      codeCoverageEnabled = "YES"
+      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "264C4E41A52396FBD76C9153"
+            BuildableName = "SNSLogin.app"
+            BlueprintName = "SNSLogin"
+            ReferencedContainer = "container:SNSLogin.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+      <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "1D2ED0429D2CFD4129FD0F58"
+               BuildableName = "SNSLoginTests.xctest"
+               BlueprintName = "SNSLoginTests"
+               ReferencedContainer = "container:SNSLogin.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "B5806EC9FA3FFDF837405C4D"
+               BuildableName = "SNSLoginUITests.xctest"
+               BlueprintName = "SNSLoginUITests"
+               ReferencedContainer = "container:SNSLogin.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+      </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
@@ -43,12 +108,14 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "76C64F282B26EFA6000E0108"
+            BlueprintIdentifier = "264C4E41A52396FBD76C9153"
             BuildableName = "SNSLogin.app"
             BlueprintName = "SNSLogin"
             ReferencedContainer = "container:SNSLogin.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -60,7 +127,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "76C64F282B26EFA6000E0108"
+            BlueprintIdentifier = "264C4E41A52396FBD76C9153"
             BuildableName = "SNSLogin.app"
             BlueprintName = "SNSLogin"
             ReferencedContainer = "container:SNSLogin.xcodeproj">
