@@ -49,14 +49,6 @@ class ViewController: UIViewController {
     }
 
     private func bindButton() {
-        signUpButton.rx.tap.bind { [weak self] in
-            guard let self
-            else { return }
-            
-            self.pushToSignUpViewController()
-        }
-        .disposed(by: disposeBag)
-        
         loginButton.rx.tap.bind { [weak self] in
             guard let self
             else { return }
@@ -66,12 +58,6 @@ class ViewController: UIViewController {
         .disposed(by: disposeBag)
     }
 
-    private func pushToSignUpViewController() {
-        let vc = SNSSignUpViewController()
-        
-        self.navigationController?.pushViewController(vc, animated: true)
-    }
-    
     private func pushToLoginViewController() {
         let vc = SNSLoginViewController()
         

@@ -35,6 +35,7 @@
 		7625920B2B2700DF007579EA /* APIKeyConfig.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = APIKeyConfig.xcconfig; sourceTree = "<group>"; };
 		7625920D2B2701BD007579EA /* SuccessViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuccessViewController.swift; sourceTree = "<group>"; };
 		7625921C2B27F8D7007579EA /* SNSConfigurations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SNSConfigurations.swift; sourceTree = "<group>"; };
+		76455DC230046A6F00BED8F4 /* APIKeyConfig.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = APIKeyConfig.xcconfig; sourceTree = "<group>"; };
 		76C64F292B26EFA6000E0108 /* SNSLogin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SNSLogin.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		76C64F2C2B26EFA6000E0108 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		76C64F2E2B26EFA6000E0108 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -126,6 +127,7 @@
 				76C64F3A2B26EFA8000E0108 /* Info.plist */,
 				7625920B2B2700DF007579EA /* APIKeyConfig.xcconfig */,
 				7625921B2B27F8C2007579EA /* Configurations */,
+				76455DC230046A6F00BED8F4 /* APIKeyConfig.xcconfig */,
 			);
 			path = SNSLogin;
 			sourceTree = "<group>";
